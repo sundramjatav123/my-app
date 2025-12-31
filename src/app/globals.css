@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --rv-h1: clamp(2rem, 5vw, 3rem);
+  --rv-h2: clamp(1.8rem, 4.5vw, 2.5rem);
+  --rv-h3: clamp(1.7rem, 4vw, 2.3rem);
+  --rv-h4: clamp(1.5rem, 3.5vw, 2rem);
+  --rv-h5: clamp(1.4rem, 3vw, 1.8rem);
+  --rv-h6: clamp(1.2rem, 2.5vw, 1.5rem);
+  --rv-p: clamp(1rem, 2vw, 1rem);
+  --rv-body-font: "Urbanist", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: var(--rv-body-font);
+}
+
+html,
+body,
+#__next {
+  padding: 0;
+  margin: 0;
+  height: 100%;
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--rv-body-font);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: var(--rv-h1);
+}
+
+h2 {
+  font-size: var(--rv-h2);
+}
+
+h3 {
+  font-size: var(--rv-h3);
+}
+
+h4 {
+  font-size: var(--rv-h4);
+}
+
+h5 {
+  font-size: var(--rv-h5);
+}
+
+h6 {
+  font-size: var(--rv-h6);
+}
+
+a {
+  font-size: var(--rv-p);
+  text-decoration: none;
+  font-family: var(--rv-body-font);
+}
+
+p,
+span,
+em,
+button,
+li {
+  font-size: var(--rv-p);
+  font-family: var(--rv-body-font);
+  line-height: 1.6;
+}
